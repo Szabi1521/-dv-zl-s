@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\Üdvözlés\Üdvözlés\bin\Debug\Üdvözlés.exe.config
+C:\Users\tanulo\source\repos\Üdvözlés\Üdvözlés\bin\Debug\Üdvözlés.exe
+C:\Users\tanulo\source\repos\Üdvözlés\Üdvözlés\bin\Debug\Üdvözlés.pdb
+C:\Users\tanulo\source\repos\Üdvözlés\Üdvözlés\obj\Debug\Üdvözlés.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\Üdvözlés\Üdvözlés\obj\Debug\Üdvözlés.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Üdvözlés\Üdvözlés\obj\Debug\Üdvözlés.exe
+C:\Users\tanulo\source\repos\Üdvözlés\Üdvözlés\obj\Debug\Üdvözlés.pdb
